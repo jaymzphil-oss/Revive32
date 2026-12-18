@@ -8,7 +8,7 @@ The project is the 32-bit port. The Fire Sticks are two devices we used to prove
 
 **Tested from Linux:** Fire TV Stick AFTT and Fire TV Stick Lite AFTSS. Both got shares accepted by the Verus pool. Windows and macOS setup have not been verified end to end.
 
-**Also mined on older phones during development:** Astra’s notes record accepted shares from three phones on earlier builds: 77 on an A571VL (Android 5.1.1), 12 on a Galaxy Core Prime (Android 4.4.4), and 2 on a 4060W (Android 6.0.1). The A571VL also restarted mining and SSH through Termux:Boot in a separate reboot test. The Core Prime needed a separate KitKat app that isn’t included. These are historical runs, not rc.4 phone tests. [See the device results](docs/testing.md#earlier-android-phone-runs).
+**Also mined on older phones during development:** The pool accepted shares from earlier builds on the A571VL, Galaxy Core Prime, and 4060W. A separate A571VL test verified that Termux:Boot restarted the miner and SSH. The Core Prime needed a separate KitKat app that isn’t included. These are historical runs, not rc.4 phone tests. [See the device results](docs/testing.md#earlier-android-phone-runs).
 
 ![Revive32: 32-bit ARM](brand/revive32.png)
 
@@ -34,8 +34,8 @@ Start with [Fire TV from a computer](#fire-tv-stick-from-a-computer) or [Android
 
 | Device | System | Selected executable | Evidence |
 |---|---|---|---|
-| Fire TV Stick AFTT, Cortex-A7 | Fire OS, API 22, 32-bit | verus-neon | Offline self-test passed and the live Verus pool accepted a share |
-| Fire TV Stick Lite AFTSS, Cortex-A53 | API 28, 32-bit userspace | verus-crypto | Offline self-test passed and the live Verus pool accepted a share |
+| Fire TV Stick AFTT, Cortex-A7 | Fire OS, API 22, 32-bit | verus-neon | Offline self-test passed and the Verus pool accepted shares |
+| Fire TV Stick Lite AFTSS, Cortex-A53 | API 28, 32-bit userspace | verus-crypto | Offline self-test passed and the Verus pool accepted shares |
 | Other ARM Android phones or TV devices | API 22+, armeabi-v7a | Automatic selection | Experimental, test first |
 
 The launcher checks for NEON and either VFPv4 or AES plus PMULL. Both files are ELF32. A 64-bit processor can run the crypto variant when its OS supports 32-bit apps and exposes the instructions. ARM64-only Android, x86, non-NEON ARM, desktop Linux, iOS and non-Android Fire TV systems are outside this release. There is no APK.
@@ -97,9 +97,9 @@ sh start.sh
 3. Use the prompts above. **Ctrl+C** stops mining. To uninstall, stop it and delete only the extracted version folder. Nothing is installed at boot.
 
 
-## Field performance
+## Earlier Fire TV field tests
 
-The original four-thread clients averaged **76.3 kH/s on AFTT** and **519.6 kH/s on Lite** in separate multi-hour sessions. The AFTT sensor reached **85°C**. These are historical observations. Candidate performance, power efficiency and sustained reliability remain unmeasured. [Method, rejects and test coverage](docs/testing.md).
+The pool also accepted shares from earlier builds on the AFTT and AFTSS Lite. Those tests do not establish performance, efficiency or reliability for this prerelease. [See what was tested](docs/testing.md).
 
 ## Share your test results
 
