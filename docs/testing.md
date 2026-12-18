@@ -15,8 +15,8 @@ These are archived development runs, not a compatibility claim for rc.4.
 | Device | Android | Build and setup | Result |
 | --- | --- | --- | --- |
 | Samsung Galaxy Core Prime (SM-G360P) | 4.4.4 / API 19 | Earlier rc.2 NEON binary, using a separate local KitKat compatibility app | 12 accepted, 0 rejected after the first reboot, per the development handoff. Later captures were separate sessions. |
-| 4060W | 6.0.1 / API 23 | Earlier ARMv7 NEON build, four threads, direct Wi-Fi pool connection | 2 accepted shares, per the mobile testing handoff. |
-| A571VL | 5.1.1 / API 22 | Earlier four-thread NEON build, Termux:Boot and SSH | Connected and hashed after reboot. No submitted shares in the recorded sample. |
+| 4060W | 6.0.1 / API 23 | rc.2 NEON, four threads, direct Wi-Fi pool connection | 2 accepted shares, per the mobile testing handoff. |
+| A571VL | 5.1.1 / API 22 | rc.2 NEON, four threads; direct run and separate Termux:Boot + SSH reboot run | 77 accepted and 0 rejected in the direct session before it exited with code 8. In the separate reboot test, Termux:Boot started SSH and the miner, the pool authorized it, and the first sample reached 37.2 kH/s before any shares were submitted. |
 
 The separate KitKat app is not included. The public rc.4 ZIP requires at least API 22, support for 32-bit ARM apps, and the CPU features listed in the [README](../README.md).
 
