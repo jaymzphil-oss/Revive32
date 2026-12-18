@@ -8,7 +8,7 @@ The project is the 32-bit port. The Fire Sticks are two devices we used to prove
 
 **Tested from Linux:** Fire TV Stick AFTT and Fire TV Stick Lite AFTSS. Both got shares accepted by the Verus pool. Windows and macOS setup have not been verified end to end.
 
-**Older Android experiment:** The earlier rc.2 miner connected to the Verus pool and computed hashes on a Samsung Galaxy Core Prime (SM-G360P, Android 4.4.4) using a separate custom compatibility app. No accepted shares were recorded in that test. The app is not included here, and the public rc.4 ZIP does not support Android 4.4.
+**Also mined on older phones during development:** Archived test notes record 12 accepted shares on the Galaxy Core Prime (SM-G360P, Android 4.4.4) and 2 on the 4060W (Android 6.0.1). Those results are from earlier builds, not rc.4. The Core Prime used a separate KitKat compatibility app that is not included in this release. [See the device results](docs/testing.md#earlier-android-phone-runs).
 
 ![Revive32: 32-bit ARM](brand/revive32.png)
 

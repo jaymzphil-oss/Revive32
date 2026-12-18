@@ -8,12 +8,18 @@ The developer donation defaults to 2% and uses a fixed recipient. Change the per
 
 The packaged PC launcher also passed the full transfer, readback and cleanup path over ADB from Linux to both Sticks. Their existing ADB authorization remained unchanged. On a OnePlus 8 Pro, file transfer and readback worked but the launcher stopped because the kernel did not expose the expected NEON flag. Windows, macOS and first-time ADB authorization were not tested end to end.
 
-## Earlier Android experiment, separate from the public release
+## Earlier Android phone runs
 
-The earlier rc.2 NEON binary ran on a Samsung Galaxy Core Prime (SM-G360P, Android 4.4.4/API 19, armeabi-v7a) through a separate custom app with a KitKat compatibility layer. The phone connected and hashed, but its saved logs did not record any accepted shares. The custom app is not included in this release; the public rc.4 package targets API 22 or newer.
+These are archived development runs, not a compatibility claim for rc.4.
+
+| Device | Android | Build and setup | Result |
+| --- | --- | --- | --- |
+| Samsung Galaxy Core Prime (SM-G360P) | 4.4.4 / API 19 | Earlier rc.2 NEON binary, using a separate local KitKat compatibility app | 12 accepted, 0 rejected after the first reboot, per the development handoff. Later captures were separate sessions. |
+| 4060W | 6.0.1 / API 23 | Earlier ARMv7 NEON build, four threads, direct Wi-Fi pool connection | 2 accepted shares, per the mobile testing handoff. |
+| A571VL | 5.1.1 / API 22 | Earlier four-thread NEON build, Termux:Boot and SSH | Connected and hashed after reboot. No submitted shares in the recorded sample. |
+
+The separate KitKat app is not included. The public rc.4 ZIP requires at least API 22, support for 32-bit ARM apps, and the CPU features listed in the [README](../README.md).
 
 ## Original field runs, before rc.4
 
 Astra’s December 13–14 field logs recorded 829 accepted shares and 6 rejections on the AFTT (3 h 20 min, mean local rate 76.3 kH/s), and 1,152 accepted shares and 10 rejections on the Lite (4 h 25 min, mean local rate 519.6 kH/s). Each used an earlier four-thread build. All recorded rejections were job-not-found responses. The AFTT sensor reached 85 °C; load was uncontrolled, and wall power was not measured. These are historical observations, not a speed, efficiency, heat, or earnings claim for this prerelease.
-
-The maintainer also reports accepted shares on another older Android handset during development. We have not linked that result to an exact model and build in the available logs, so it is not listed as rc.4 validation.
