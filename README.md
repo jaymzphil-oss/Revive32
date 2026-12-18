@@ -6,6 +6,8 @@
 
 **Tested from Linux:** Fire TV Stick AFTT and Fire TV Stick Lite AFTSS. Both got shares accepted by the Verus pool. Windows and macOS setup have not been verified end to end.
 
+**Older Android experiment:** The earlier rc.2 miner connected to the Verus pool and computed hashes on a Samsung Galaxy Core Prime (SM-G360P, Android 4.4.4) using a separate custom compatibility app. No accepted shares were recorded in that test. The app is not included here, and the public rc.4 ZIP does not support Android 4.4.
+
 ![Revive32: 32-bit ARM](brand/revive32.png)
 
 The unchanged binaries identify themselves as `VerusHash ARM32` and keep their original executable names, `verus-neon` and `verus-crypto`.
@@ -94,6 +96,8 @@ sh start.sh
 The original four-thread clients averaged **76.3 kH/s on AFTT** and **519.6 kH/s on Lite** in separate multi-hour sessions. The AFTT sensor reached **85°C**. These are historical observations. Candidate performance, power efficiency and sustained reliability remain unmeasured. [Method, rejects and test coverage](docs/testing.md).
 
 ## Share your test results
+
+[Open a device report](https://github.com/jaymzphil-oss/Revive32/issues/new?template=device.yml). Older Android phones are welcome for compatibility reports if they support 32-bit ARM apps and run Android 5.1/API 22 or newer. Termux is recommended on Android 7 or newer.
 
 For any future device report, include the model, Android API, selected executable and self-test result. If you tried mining, include the thread count and measurement interval. Remove addresses, network details and device IDs. Never post private keys or full logs.
 

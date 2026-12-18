@@ -7,3 +7,7 @@ Each of those same binary files then submitted an accepted share to the Verus po
 The developer donation defaults to 2% and uses a fixed recipient. Change the percentage in the settings or set it to 0 to opt out. The miner's payout wallet is separate. See [Donation and fees](fee.md) for the full settings.
 
 The packaged PC launcher also passed the full transfer, readback and cleanup path over ADB from Linux to both Sticks. Their existing ADB authorization remained unchanged. On a OnePlus 8 Pro, file transfer and readback worked but the launcher stopped because the kernel did not expose the expected NEON flag. Windows, macOS and first-time ADB authorization were not tested end to end.
+
+## Earlier Android experiment, separate from the public release
+
+The earlier rc.2 NEON binary ran on a Samsung Galaxy Core Prime (SM-G360P, Android 4.4.4/API 19, armeabi-v7a) through a separate custom app with a KitKat compatibility layer. The phone connected and hashed, but its saved logs did not record any accepted shares. The custom app is not included in this release; the public rc.4 package targets API 22 or newer.
