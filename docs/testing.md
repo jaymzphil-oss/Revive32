@@ -5,3 +5,5 @@ The rc.4 NEON binary passed 1,024 offline VerusHash 2.3 checks on an AFTT Fire T
 Each of those same binary files then submitted an accepted share to the Verus pool on its matching stick with donation set to 0%. The pool also reported positive accepted share weight for the two unique test workers. These short runs did not verify payouts, sustained performance, or live donation routing.
 
 The developer donation defaults to 2% and uses a fixed recipient. Change the percentage in the settings or set it to 0 to opt out. The miner's payout wallet is separate. See [Donation and fees](fee.md) for the full settings.
+
+The packaged PC launcher also passed the full transfer, readback and cleanup path over ADB from Linux to both Sticks. Their existing ADB authorization remained unchanged. On a OnePlus 8 Pro, file transfer and readback worked but the launcher stopped because the kernel did not expose the expected NEON flag. Windows, macOS and first-time ADB authorization were not tested end to end.

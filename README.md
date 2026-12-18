@@ -10,7 +10,7 @@ Revive32 runs in the foreground on devices that support 32-bit ARM apps. The lau
 
 **Prerelease · v0.1.0-rc.4**
 
-Start with [Fire TV from a computer](#fire-tv-stick-from-a-computer) or [Android with Termux](#android-phone-or-an-existing-termux-installation) after checking the [requirements](#before-you-start). The ZIP includes both binaries and launchers. No root, automatic startup, telemetry or background updater.
+Start with [Fire TV from a computer](#fire-tv-stick-from-a-computer) or [Android with Termux](#android-phone-or-an-existing-termux-installation) after checking the [requirements](#before-you-start). The ZIP includes both binaries and launchers. No root, automatic startup, telemetry or background updater. The PC launcher was tested end to end from Linux on both Fire TV models below, with existing ADB authorization. Windows/macOS and first-time ADB authorization were not verified. Some phones that advertise 32-bit apps can still be rejected if their kernel does not expose the expected NEON flags; do not bypass this check.
 
 **2% developer donation by default.** Enter `0` to disable it, or choose 0–100% in steps of 0.01%. The miner assigns the selected share of hash work to `RYJn3QtK5k9hL6mTwaV15gFBg2tdvSjQXE` on your pool. At 100% your account receives no work. Actual pool rewards vary. [How it works and how to opt out](docs/fee.md).
 

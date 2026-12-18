@@ -22,7 +22,7 @@ bash tests/launcher.sh
 python3 firetv.py --verify
 ```
 
-Stop if any command fails. With an existing verified NDK, set ANDROID_NDK_HOME to it and skip the download. This candidate has no remote or release tag.
+Stop if any command fails. With an existing verified NDK, set ANDROID_NDK_HOME to it and skip the download.
 
 The build compiles the JSON and Haraka C sources with Clang, then CLHash and the client with Clang++. It uses O3, disabled strict aliasing, position-independent executables, stack protection, RELRO, static C++ runtime, section collection, source path mapping and stripping. Runtime imports are Android system libraries only. The older target uses Cortex-A7 NEON/VFPv4 in ARM mode. The accelerated target uses ARMv8-A crypto instructions in AArch32. See [build.sh](../build.sh) for exact flags. Never remove the aliasing flag without repeating the reference tests.
 
@@ -30,7 +30,7 @@ Local build hashes are in build/SHA256SUMS. Repeat in a clean directory and comp
 
 ## Verify the download
 
-Locally generated archives are checked against dist/SHA256SUMS. This candidate does not run any publishing workflow. No attestation exists for it.
+Check locally generated archives against dist/SHA256SUMS and downloaded archives against SHA256SUMS from the matching release. This project has no automated publishing workflow or signed build attestation.
 
 ## Release procedure
 
