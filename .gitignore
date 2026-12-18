@@ -1,0 +1,12 @@
+/work/
+/bin/
+/build/
+/dist/
+*.log
+*.env
+*.conf
+*.key
+*.pem
+*.apk
+*.o
+__pycache__/
