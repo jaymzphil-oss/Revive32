@@ -11,3 +11,9 @@ The packaged PC launcher also passed the full transfer, readback and cleanup pat
 ## Earlier Android experiment, separate from the public release
 
 The earlier rc.2 NEON binary ran on a Samsung Galaxy Core Prime (SM-G360P, Android 4.4.4/API 19, armeabi-v7a) through a separate custom app with a KitKat compatibility layer. The phone connected and hashed, but its saved logs did not record any accepted shares. The custom app is not included in this release; the public rc.4 package targets API 22 or newer.
+
+## Original field runs, before rc.4
+
+Astra’s December 13–14 field logs recorded 829 accepted shares and 6 rejections on the AFTT (3 h 20 min, mean local rate 76.3 kH/s), and 1,152 accepted shares and 10 rejections on the Lite (4 h 25 min, mean local rate 519.6 kH/s). Each used an earlier four-thread build. All recorded rejections were job-not-found responses. The AFTT sensor reached 85 °C; load was uncontrolled, and wall power was not measured. These are historical observations, not a speed, efficiency, heat, or earnings claim for this prerelease.
+
+The maintainer also reports accepted shares on another older Android handset during development. We have not linked that result to an exact model and build in the available logs, so it is not listed as rc.4 validation.

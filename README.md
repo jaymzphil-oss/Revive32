@@ -1,8 +1,10 @@
 # Revive32
 
-**32-bit Verus mining for compatible Android devices and Fire TV Sticks.**
+**Native VerusHash 2.3 mining for Android devices that can run 32-bit ARM apps.**
 
-[Download the Android ZIP](https://github.com/jaymzphil-oss/Revive32/releases/download/v0.1.0-rc.4/Revive32-0.1.0-rc.4-android.zip) · [Verify with SHA256SUMS](https://github.com/jaymzphil-oss/Revive32/releases/download/v0.1.0-rc.4/SHA256SUMS) · [Fire Stick setup](#fire-tv-stick-from-a-computer) · [All release files](https://github.com/jaymzphil-oss/Revive32/releases/tag/v0.1.0-rc.4)
+The project is the 32-bit port. The Fire Sticks are two devices we used to prove it works on a live pool.
+
+[Download the Android ZIP](https://github.com/jaymzphil-oss/Revive32/releases/download/v0.1.0-rc.4/Revive32-0.1.0-rc.4-android.zip) · [Verify with SHA256SUMS](https://github.com/jaymzphil-oss/Revive32/releases/download/v0.1.0-rc.4/SHA256SUMS) · [Android setup](#android-phone-or-an-existing-termux-installation) · [Fire Stick setup](#fire-tv-stick-from-a-computer) · [All release files](https://github.com/jaymzphil-oss/Revive32/releases/tag/v0.1.0-rc.4)
 
 **Tested from Linux:** Fire TV Stick AFTT and Fire TV Stick Lite AFTSS. Both got shares accepted by the Verus pool. Windows and macOS setup have not been verified end to end.
 
@@ -14,7 +16,11 @@ The unchanged binaries identify themselves as `VerusHash ARM32` and keep their o
 
 **VerusHash 2.3 for 32-bit Android and Fire TV Stick**
 
-Revive32 runs in the foreground on devices that support 32-bit ARM apps. The launcher picks a native executable for your CPU. One uses AES and PMULL instructions. The other runs on older Cortex-A7 hardware without those instructions. You can run the offline self-test without a wallet or a pool.
+## What the 32-bit port does
+
+- **Two native 32-bit builds.** One uses NEON on eligible older processors without hardware crypto instructions; the other uses AES and PMULL when the processor exposes both. Neither executable needs a 64-bit Android operating system.
+- **One launcher, based on CPU features.** The launcher checks what the operating system and processor support and selects the appropriate build. The package runs in the foreground, with no root, app installation, or boot service required.
+- **Reproducible executables.** A clean rebuild matched both release binaries byte for byte. The source, build instructions, and [upstream attribution](docs/provenance.md) are available.
 
 **Prerelease · v0.1.0-rc.4**
 
