@@ -1,5 +1,11 @@
 # Revive32
 
+**32-bit Verus mining for compatible Android devices and Fire TV Sticks.**
+
+[Download the Android ZIP](https://github.com/jaymzphil-oss/Revive32/releases/download/v0.1.0-rc.4/Revive32-0.1.0-rc.4-android.zip) · [Verify with SHA256SUMS](https://github.com/jaymzphil-oss/Revive32/releases/download/v0.1.0-rc.4/SHA256SUMS) · [Fire Stick setup](#fire-tv-stick-from-a-computer) · [All release files](https://github.com/jaymzphil-oss/Revive32/releases/tag/v0.1.0-rc.4)
+
+**Tested from Linux:** Fire TV Stick AFTT and Fire TV Stick Lite AFTSS. Both got shares accepted by the Verus pool. Windows and macOS setup have not been verified end to end.
+
 ![Revive32: 32-bit ARM](brand/revive32.png)
 
 The unchanged binaries identify themselves as `VerusHash ARM32` and keep their original executable names, `verus-neon` and `verus-crypto`.
